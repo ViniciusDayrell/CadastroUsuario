@@ -1,0 +1,4 @@
+Nome: Vinicius
+Idade: 25
+E-mail: teste@teste.com
+----------------------

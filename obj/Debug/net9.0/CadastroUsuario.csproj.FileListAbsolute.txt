@@ -1,0 +1,14 @@
+C:\Users\Vinicius Mendes\Desktop\Projetos\CadastroUsuario\bin\Debug\net9.0\CadastroUsuario.exe
+C:\Users\Vinicius Mendes\Desktop\Projetos\CadastroUsuario\bin\Debug\net9.0\CadastroUsuario.deps.json
+C:\Users\Vinicius Mendes\Desktop\Projetos\CadastroUsuario\bin\Debug\net9.0\CadastroUsuario.runtimeconfig.json
+C:\Users\Vinicius Mendes\Desktop\Projetos\CadastroUsuario\bin\Debug\net9.0\CadastroUsuario.dll
+C:\Users\Vinicius Mendes\Desktop\Projetos\CadastroUsuario\bin\Debug\net9.0\CadastroUsuario.pdb
+C:\Users\Vinicius Mendes\Desktop\Projetos\CadastroUsuario\obj\Debug\net9.0\CadastroUsuario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vinicius Mendes\Desktop\Projetos\CadastroUsuario\obj\Debug\net9.0\CadastroUsuario.AssemblyInfoInputs.cache
+C:\Users\Vinicius Mendes\Desktop\Projetos\CadastroUsuario\obj\Debug\net9.0\CadastroUsuario.AssemblyInfo.cs
+C:\Users\Vinicius Mendes\Desktop\Projetos\CadastroUsuario\obj\Debug\net9.0\CadastroUsuario.csproj.CoreCompileInputs.cache
+C:\Users\Vinicius Mendes\Desktop\Projetos\CadastroUsuario\obj\Debug\net9.0\CadastroUsuario.dll
+C:\Users\Vinicius Mendes\Desktop\Projetos\CadastroUsuario\obj\Debug\net9.0\refint\CadastroUsuario.dll
+C:\Users\Vinicius Mendes\Desktop\Projetos\CadastroUsuario\obj\Debug\net9.0\CadastroUsuario.pdb
+C:\Users\Vinicius Mendes\Desktop\Projetos\CadastroUsuario\obj\Debug\net9.0\CadastroUsuario.genruntimeconfig.cache
+C:\Users\Vinicius Mendes\Desktop\Projetos\CadastroUsuario\obj\Debug\net9.0\ref\CadastroUsuario.dll
